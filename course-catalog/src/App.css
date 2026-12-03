@@ -1,0 +1,61 @@
+.app {
+  min-height: 100vh;
+  padding: 2rem;
+  background: #0f172a; /* dark blue */
+  color: #e5e7eb;      /* light gray text */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.app__title {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Card styles */
+.course-card {
+  background: #111827;
+  border-radius: 0.75rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid #1f2937;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.course-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.course-card__title {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.course-card__badge {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background: #f97316;
+  color: #111827;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.course-card__level {
+  font-size: 0.9rem;
+  color: #9ca3af;
+  margin-bottom: 0.25rem;
+}
+
+.course-card__duration {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
