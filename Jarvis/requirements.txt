@@ -1,0 +1,6 @@
+langchain-community
+langchain-openai
+langgraph
+psutil
+python-dotenv
+duckduckgo-search
