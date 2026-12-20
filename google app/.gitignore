@@ -1,0 +1,8 @@
+scheduler_auth.json
+__pycache__/
+*.pyc
+venv/
+.env/
+.DS_Store
+config/local*.yaml
+config/local*.json
