@@ -247,11 +247,13 @@ def save_week_schedule(history, week_start, schedule, path=None):
     history["weeks"][week_start.isoformat()] = [
         {
             "date": day.isoformat(),
+            "shift_name": shift_name,
+            "shift_time": shift_time,
             "employee": employee,
             "hours": hours,
         }
         for day, shifts in schedule.items()
-        for _, _, employee, hours in shifts
+        for shift_name, shift_time, employee, hours in shifts
     ]
     save_schedule_history(history, path)
 

@@ -11,6 +11,7 @@ are stored as notes and are not automatically applied to assignments.
 import math
 import smtplib
 import tkinter as tk
+import sys
 from datetime import date, timedelta
 from tkinter import messagebox, simpledialog, ttk
 from email.utils import parseaddr
@@ -60,11 +61,8 @@ class ShiftSchedulerApp:
             self.load_employee_info(self.employees[0])
 
     def build_interface(self):
-        self.root.columnconfigure(0, weight=1)
-        self.root.rowconfigure(1, weight=1)
-
         header = ttk.Frame(self.root, padding=(12, 12, 12, 6))
-        header.grid(row=0, column=0, sticky="ew")
+        header.place(relx=0, rely=0, relwidth=1, height=55)
         header.columnconfigure(0, weight=1)
         ttk.Label(
             header, text="Weekly Shift Scheduler", font=("TkDefaultFont", 18, "bold")
@@ -80,12 +78,12 @@ class ShiftSchedulerApp:
         ).grid(row=0, column=3, padx=(6, 0))
 
         content = ttk.Frame(self.root, padding=(12, 6, 12, 12))
-        content.grid(row=1, column=0, sticky="nsew")
+        content.place(relx=0, rely=55 / 760, relwidth=1, height=675)
         content.columnconfigure(1, weight=1)
         content.rowconfigure(0, weight=1)
 
-        sidebar = ttk.Frame(content, width=310)
-        sidebar.grid(row=0, column=0, sticky="ns", padx=(0, 10))
+        sidebar = ttk.Frame(content, width=260)
+        sidebar.grid(row=0, column=0, sticky="ns", padx=(0, 12))
         sidebar.grid_propagate(False)
 
         employees_box = ttk.LabelFrame(sidebar, text="Employees", padding=8)
@@ -105,7 +103,7 @@ class ShiftSchedulerApp:
         information_box = ttk.LabelFrame(
             sidebar, text="Employee information", padding=8
         )
-        information_box.pack(fill="X", expand=False, pady=(0, 10))
+        information_box.pack(fill="x", expand=False, pady=(0, 10))
         self.info_vars = {
             field: tk.StringVar()
             for field in ("email", "phone", "role", "availability")
@@ -181,9 +179,9 @@ class ShiftSchedulerApp:
             yscrollcommand=vertical_scroll.set, xscrollcommand=horizontal_scroll.set
         )
         self.status = tk.StringVar(value="Generate a schedule to get started.")
-        ttk.Label(self.root, textvariable=self.status, padding=(12, 0, 12, 8)).grid(
-            row=2, column=0, sticky="w"
-        )
+        ttk.Label(
+            self.root, textvariable=self.status, padding=(12, 0, 12, 8)
+        ).place(relx=0, rely=730 / 760, relwidth=1, height=30)
 
     def persist_settings(self):
         self.history["employees"] = self.employees
@@ -465,7 +463,9 @@ class ShiftSchedulerApp:
         self.schedule_view.delete("1.0", tk.END)
         self.schedule_view.insert("1.0", report)
         self.schedule_view.configure(state="disabled")
-        self.status.set(f"Schedule generated for the week of {week_start:%B %-d} {week_start.day}.")
+        self.status.set(
+            f"Schedule generated for the week of {week_start.strftime('%B %d')}."
+        )
 
     def selected_employee(self):
         selection = self.employee_list.curselection()
@@ -531,6 +531,15 @@ class ShiftSchedulerApp:
 
 
 def main():
+    if "--desktop" not in sys.argv:
+        try:
+            from ShiftSchedulerWeb import run_web_app
+        except ImportError as error:
+            print(f"Could not start the browser interface: {error}", flush=True)
+            return
+        run_web_app()
+        return
+
     try:
         root = tk.Tk()
     except tk.TclError as error:
@@ -545,9 +554,12 @@ def main():
             messagebox.showerror("Could not open scheduler", str(error), parent=root)
         root.destroy()
         return
+    root.geometry("1180x760")
     root.update_idletasks()
     root.deiconify()
     root.lift()
+    root.focus_force()
+    root.after_idle(lambda: root.update_idletasks())
     print("Scheduler window opened. Close it to return to the terminal.", flush=True)
     root.mainloop()
     print("Scheduler window closed.", flush=True)

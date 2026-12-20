@@ -106,14 +106,165 @@
         "employee": "Alex",
         "hours": 8.0
       }
+    ],
+    "2026-12-14": [
+      {
+        "date": "2026-12-14",
+        "shift_name": "Morning",
+        "shift_time": "7:00 AM - 3:00 PM",
+        "employee": "Ashley",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-14",
+        "shift_name": "Evening",
+        "shift_time": "3:00 PM - 11:00 PM",
+        "employee": "Tania",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-14",
+        "shift_name": "Night",
+        "shift_time": "11:00 PM - 7:00 AM",
+        "employee": "Deb",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-15",
+        "shift_name": "Morning",
+        "shift_time": "7:00 AM - 3:00 PM",
+        "employee": "Janea",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-15",
+        "shift_name": "Evening",
+        "shift_time": "3:00 PM - 11:00 PM",
+        "employee": "Ollie",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-15",
+        "shift_name": "Night",
+        "shift_time": "11:00 PM - 7:00 AM",
+        "employee": "Mel",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-16",
+        "shift_name": "Morning",
+        "shift_time": "7:00 AM - 3:00 PM",
+        "employee": "Sheila",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-16",
+        "shift_name": "Evening",
+        "shift_time": "3:00 PM - 11:00 PM",
+        "employee": "Ashley",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-16",
+        "shift_name": "Night",
+        "shift_time": "11:00 PM - 7:00 AM",
+        "employee": "Tania",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-17",
+        "shift_name": "Morning",
+        "shift_time": "7:00 AM - 3:00 PM",
+        "employee": "Deb",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-17",
+        "shift_name": "Evening",
+        "shift_time": "3:00 PM - 11:00 PM",
+        "employee": "Janea",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-17",
+        "shift_name": "Night",
+        "shift_time": "11:00 PM - 7:00 AM",
+        "employee": "Ollie",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-18",
+        "shift_name": "Morning",
+        "shift_time": "7:00 AM - 3:00 PM",
+        "employee": "Mel",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-18",
+        "shift_name": "Evening",
+        "shift_time": "3:00 PM - 11:00 PM",
+        "employee": "Sheila",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-18",
+        "shift_name": "Night",
+        "shift_time": "11:00 PM - 7:00 AM",
+        "employee": "Ashley",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-19",
+        "shift_name": "Morning",
+        "shift_time": "7:00 AM - 3:00 PM",
+        "employee": "Tania",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-19",
+        "shift_name": "Evening",
+        "shift_time": "3:00 PM - 11:00 PM",
+        "employee": "Deb",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-19",
+        "shift_name": "Night",
+        "shift_time": "11:00 PM - 7:00 AM",
+        "employee": "Janea",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-20",
+        "shift_name": "Morning",
+        "shift_time": "7:00 AM - 3:00 PM",
+        "employee": "Ollie",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-20",
+        "shift_name": "Evening",
+        "shift_time": "3:00 PM - 11:00 PM",
+        "employee": "Mel",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-20",
+        "shift_name": "Night",
+        "shift_time": "11:00 PM - 7:00 AM",
+        "employee": "Sheila",
+        "hours": 8.0
+      }
     ]
   },
   "employees": [
-    "Jordan",
-    "Taylor",
-    "Morgan",
-    "Sam",
-    "Ashley"
+    "Ashley",
+    "Tania",
+    "Deb",
+    "Janea",
+    "Ollie",
+    "Mel",
+    "Sheila"
   ],
   "shifts": {
     "Morning": [
@@ -128,5 +279,14 @@
       "11:00 PM - 7:00 AM",
       8.0
     ]
+  },
+  "employee_info": {
+    "Ashley": {
+      "email": "alhammer1987@gmail.com",
+      "phone": "8015645163",
+      "role": "",
+      "availability": "",
+      "time_off_requests": ""
+    }
   }
 }
