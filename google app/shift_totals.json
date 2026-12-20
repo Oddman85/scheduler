@@ -1,0 +1,132 @@
+{
+  "weeks": {
+    "2026-11-30": [
+      {
+        "date": "2026-11-30",
+        "employee": "Alex",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-11-30",
+        "employee": "Jordan",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-11-30",
+        "employee": "Taylor",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-01",
+        "employee": "Morgan",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-01",
+        "employee": "Sam",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-01",
+        "employee": "Alex",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-02",
+        "employee": "Jordan",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-02",
+        "employee": "Taylor",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-02",
+        "employee": "Morgan",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-03",
+        "employee": "Sam",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-03",
+        "employee": "Alex",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-03",
+        "employee": "Jordan",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-04",
+        "employee": "Taylor",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-04",
+        "employee": "Morgan",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-04",
+        "employee": "Sam",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-05",
+        "employee": "Alex",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-05",
+        "employee": "Jordan",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-05",
+        "employee": "Taylor",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-06",
+        "employee": "Morgan",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-06",
+        "employee": "Sam",
+        "hours": 8.0
+      },
+      {
+        "date": "2026-12-06",
+        "employee": "Alex",
+        "hours": 8.0
+      }
+    ]
+  },
+  "employees": [
+    "Jordan",
+    "Taylor",
+    "Morgan",
+    "Sam",
+    "Ashley"
+  ],
+  "shifts": {
+    "Morning": [
+      "7:00 AM - 3:00 PM",
+      8.0
+    ],
+    "Evening": [
+      "3:00 PM - 11:00 PM",
+      8.0
+    ],
+    "Night": [
+      "11:00 PM - 7:00 AM",
+      8.0
+    ]
+  }
+}
